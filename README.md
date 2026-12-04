@@ -1,6 +1,5 @@
 # COMP 3203: ASSIGNMENT 03 (Binary Trie IP Address Manager)
 ## AUTHOR: OLU OGUNMERU
-## STUDENT NUMBER: 101229829
 
 ## Description
 
