@@ -1,4 +1,4 @@
-# COMP 3203: ASSIGNMENT 03 (Binary Trie IP Address Manager)
+# Binary Trie IP Address Manager
 ## AUTHOR: OLU OGUNMERU
 
 ## Description
